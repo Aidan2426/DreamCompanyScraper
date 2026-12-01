@@ -12523,5 +12523,38 @@
   "Theodore, AL": {
     "lat": 30.5463684,
     "lon": -88.2023937
+  },
+  "Casablanca, Morocco, MA": null,
+  "Essen, DE": {
+    "lat": 30.3985251,
+    "lon": -91.1070494
+  },
+  "Pease Air National Guard Base, NH": {
+    "lat": 43.0892846,
+    "lon": -70.8194739
+  },
+  "Cambridge, MD": {
+    "lat": 38.5700533,
+    "lon": -76.077268
+  },
+  "Rutherford, NJ": {
+    "lat": 40.826489,
+    "lon": -74.1068091
+  },
+  "Post Falls, ID": {
+    "lat": 47.7110106,
+    "lon": -116.9480877
+  },
+  "EDMOND, OK": {
+    "lat": 35.6571367,
+    "lon": -97.4649038
+  },
+  "LOWELL, AR": {
+    "lat": 36.2553543,
+    "lon": -94.1307587
+  },
+  "PEARL, MS": {
+    "lat": 32.2735792,
+    "lon": -90.127881
   }
 }
