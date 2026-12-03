@@ -12556,5 +12556,35 @@
   "PEARL, MS": {
     "lat": 32.2735792,
     "lon": -90.127881
-  }
+  },
+  "Kingsford, MI": {
+    "lat": 45.794956,
+    "lon": -88.072071
+  },
+  "St George, SC": {
+    "lat": 33.1859958,
+    "lon": -80.5756534
+  },
+  "San Francisco Bay Area, NY": null,
+  "March Air Force Base, CA": {
+    "lat": 43.2204575,
+    "lon": -75.4158041
+  },
+  "Clearwater, TX": {
+    "lat": 32.9998439,
+    "lon": -95.2013303
+  },
+  "Fort Morgan, CO": {
+    "lat": 40.2502582,
+    "lon": -103.799951
+  },
+  "Baldwin Park, CA": {
+    "lat": 34.0854739,
+    "lon": -117.9611761
+  },
+  "San Francisco, AZ": {
+    "lat": 37.7879363,
+    "lon": -122.4075201
+  },
+  "Remote - US: San Francisco, CA": null
 }
