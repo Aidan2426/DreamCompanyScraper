@@ -12586,5 +12586,13 @@
     "lat": 37.7879363,
     "lon": -122.4075201
   },
-  "Remote - US: San Francisco, CA": null
+  "Remote - US: San Francisco, CA": null,
+  "Millersburg, PA": {
+    "lat": 40.5417153,
+    "lon": -76.9614003
+  },
+  "Phoenix, WA": {
+    "lat": 47.2064139,
+    "lon": -122.4059709
+  }
 }
