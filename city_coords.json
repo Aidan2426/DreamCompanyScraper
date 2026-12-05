@@ -12594,5 +12594,26 @@
   "Phoenix, WA": {
     "lat": 47.2064139,
     "lon": -122.4059709
+  },
+  "Gallatin, TN": {
+    "lat": 36.3883031,
+    "lon": -86.4475898
+  },
+  "Richwood, TX": {
+    "lat": 29.0560789,
+    "lon": -95.4099403
+  },
+  "Kawaihae, HI": {
+    "lat": 20.0397244,
+    "lon": -155.829133
+  },
+  "Terre Haute Tulsa, OK": null,
+  "Whitestone, NY": {
+    "lat": 40.7945457,
+    "lon": -73.8184674
+  },
+  "San Francisco, OR": {
+    "lat": 45.4849665,
+    "lon": -122.7193777
   }
 }
