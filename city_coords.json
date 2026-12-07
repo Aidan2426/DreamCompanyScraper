@@ -12615,5 +12615,18 @@
   "San Francisco, OR": {
     "lat": 45.4849665,
     "lon": -122.7193777
+  },
+  "Saint Croix Falls, WI": {
+    "lat": 45.4104918,
+    "lon": -92.6445824
+  },
+  "Nageezi, NM": {
+    "lat": 36.2667656,
+    "lon": -107.745577
+  },
+  "Saksaulsk, KY": null,
+  "United States, MN": {
+    "lat": 45.6155088,
+    "lon": -94.2067829
   }
 }
