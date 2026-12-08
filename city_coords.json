@@ -12628,5 +12628,42 @@
   "United States, MN": {
     "lat": 45.6155088,
     "lon": -94.2067829
+  },
+  "Marathon, FL": {
+    "lat": 24.7137524,
+    "lon": -81.0903512
+  },
+  "West Ashley, SC": {
+    "lat": 32.7995721,
+    "lon": -80.0109129
+  },
+  "United States - District of Columbia - Washington, DC": {
+    "lat": 38.9007448,
+    "lon": -77.0440189
+  },
+  "Rajkot, IN": null,
+  "Mineral, VA": {
+    "lat": 38.0098412,
+    "lon": -77.9076627
+  },
+  "Seneca Falls, NY": {
+    "lat": 42.910719,
+    "lon": -76.7967848
+  },
+  "Hastings, MI": {
+    "lat": 42.6484514,
+    "lon": -85.2895235
+  },
+  "Gladstone, MO": {
+    "lat": 39.2214765,
+    "lon": -94.5719748
+  },
+  "250 Americana Way, CA": {
+    "lat": 34.144461,
+    "lon": -118.2576004
+  },
+  "Virginia, MN": {
+    "lat": 47.52326,
+    "lon": -92.536571
   }
 }
