@@ -12681,5 +12681,34 @@
   "Waynesboro, VA": {
     "lat": 38.0686668,
     "lon": -78.8893999
+  },
+  "Lewisburg, PA": {
+    "lat": 40.9645337,
+    "lon": -76.8847639
+  },
+  "Galesburg, IL": {
+    "lat": 40.9475652,
+    "lon": -90.3712169
+  },
+  "Nancy, KY": {
+    "lat": 37.0716278,
+    "lon": -84.7479687
+  },
+  "Kittanning, PA": {
+    "lat": 40.8164531,
+    "lon": -79.5219893
+  },
+  "Loganholme, DC": null,
+  "Bayside, NY": {
+    "lat": 40.7684351,
+    "lon": -73.7770774
+  },
+  "Rego Park, NY": {
+    "lat": 40.722865,
+    "lon": -73.8621025
+  },
+  "MIDLAND, GA": {
+    "lat": 32.5748608,
+    "lon": -84.827152
   }
 }
