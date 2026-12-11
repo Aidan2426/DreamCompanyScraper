@@ -12710,5 +12710,10 @@
   "MIDLAND, GA": {
     "lat": 32.5748608,
     "lon": -84.827152
+  },
+  "All Cities, LA": null,
+  "Victoria, CA": {
+    "lat": 37.7260529,
+    "lon": -122.4643427
   }
 }
