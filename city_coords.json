@@ -12739,5 +12739,31 @@
   "Sparks, MD": {
     "lat": 39.5303908,
     "lon": -76.6458407
-  }
+  },
+  "Vincennes, IN": {
+    "lat": 38.6772691,
+    "lon": -87.5286325
+  },
+  "Chester, VA": {
+    "lat": 37.3489475,
+    "lon": -77.438379
+  },
+  "Brunswick, OH": {
+    "lat": 41.2456819,
+    "lon": -81.8275398
+  },
+  "Tempe, OR": null,
+  "Brookings, OR": {
+    "lat": 42.0521298,
+    "lon": -124.2832868
+  },
+  "Middletown, NJ": {
+    "lat": 40.3898188,
+    "lon": -74.1162152
+  },
+  "West Bloomfield, MI": {
+    "lat": 42.5684073,
+    "lon": -83.3740333
+  },
+  "161 N Clark St. Suite 2230, IL": null
 }
