@@ -12838,5 +12838,34 @@
   "Cape Girardeau, MO": {
     "lat": 37.304731,
     "lon": -89.5176418
+  },
+  "Flex - San Francisco, CA": null,
+  "Edgewood, NY": {
+    "lat": 42.140367,
+    "lon": -74.2123659
+  },
+  "Kingsville, TX": {
+    "lat": 27.5158689,
+    "lon": -97.856109
+  },
+  "3 MacArthur Place, CA": {
+    "lat": 33.7015678,
+    "lon": -117.8650685
+  },
+  "MYRTLE BEACH, SC": {
+    "lat": 33.6956461,
+    "lon": -78.8900409
+  },
+  "Center Moriches, NY": {
+    "lat": 40.800558,
+    "lon": -72.7933405
+  },
+  "Taylor, TX": {
+    "lat": 32.2793121,
+    "lon": -99.8812612
+  },
+  "Brentwood, CA": {
+    "lat": 37.9317766,
+    "lon": -121.696026
   }
 }
