@@ -12879,5 +12879,17 @@
   "Nags Head, NC": {
     "lat": 35.9573923,
     "lon": -75.624062
+  },
+  "Montoursville, PA": {
+    "lat": 41.2495431,
+    "lon": -76.9267035
+  },
+  "Joint Base Pearl Harbor - Hickam, HI": {
+    "lat": 21.3368099,
+    "lon": -157.993852
+  },
+  "Villanova, PA": {
+    "lat": 40.0411671,
+    "lon": -75.3310527
   }
 }
