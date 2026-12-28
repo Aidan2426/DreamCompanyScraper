@@ -12908,5 +12908,9 @@
     "lat": 38.4428078,
     "lon": -90.1997949
   },
-  "USA - Remote, MO": null
+  "USA - Remote, MO": null,
+  "Lincoln City, IN": {
+    "lat": 38.1211634,
+    "lon": -86.9986077
+  }
 }
