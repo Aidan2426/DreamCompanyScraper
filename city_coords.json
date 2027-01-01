@@ -12940,5 +12940,10 @@
   "Montvale, NJ": {
     "lat": 41.0407563,
     "lon": -74.0288633
+  },
+  "USA - Remote, IL": null,
+  "Jacksonville Beach, FL": {
+    "lat": 30.2946859,
+    "lon": -81.3931396
   }
 }
